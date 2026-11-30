@@ -1,1 +1,6 @@
-
+torch
+torchvision
+requests
+numpy
+matplotlib
+wandb

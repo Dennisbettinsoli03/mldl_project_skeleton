@@ -172,3 +172,7 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Dataset e pesi del modello (troppo grandi per git)
+data/tiny-imagenet-200/
+checkpoints/*.pth
